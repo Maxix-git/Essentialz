@@ -1,0 +1,37 @@
+{
+	"geode": "6.0.0",
+	"gd": {
+		"win": "2.2091",
+		"android": "2.2091",
+		"mac": "2.2091",
+		"ios": "2.2091"
+	},
+	"version": "v0.1.0",
+	"id": "james.essentialz",
+	"name": "Essentialz",
+	"developer": "Maxix",
+	"description": "An all-in-one mod menu with high refresh rate support for mobile.",
+	"tags": ["universal", "utility", "customization", "cheat"],
+	"settings": {
+		"show-fps": {
+			"type": "bool",
+			"name": "Show FPS counter",
+			"description": "Shows the real FPS in the top-left corner. On Android it also shows the screen's refresh rate.",
+			"default": true
+		},
+		"force-high-refresh": {
+			"type": "bool",
+			"name": "Force high refresh rate (Android)",
+			"description": "Keeps asking Android to run the screen at its highest refresh rate. Does nothing on PC.",
+			"default": true
+		},
+		"target-hz": {
+			"type": "int",
+			"name": "Target refresh rate (Hz)",
+			"description": "0 = the highest rate your screen supports. Android only.",
+			"default": 0,
+			"min": 0,
+			"max": 240
+		}
+	}
+}
