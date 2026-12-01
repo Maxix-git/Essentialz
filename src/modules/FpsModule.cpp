@@ -9,6 +9,14 @@ void FpsModule::onLoad() {
 	log::info("FPS module loaded");
 }
 
+std::vector<Option> FpsModule::options() const {
+	return {
+		{Option::Kind::Toggle, "show-fps", "Show FPS counter", {}},
+		{Option::Kind::Toggle, "force-high-refresh", "Force high refresh rate (Android)", {}},
+		{Option::Kind::Cycle, "target-hz", "Target refresh rate (Hz)", {0, 60, 90, 120, 144, 240}},
+	};
+}
+
 void FpsModule::applyBoost() {
 	auto info = display::query();
 	if (info.ok) {

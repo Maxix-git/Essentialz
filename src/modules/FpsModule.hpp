@@ -4,6 +4,7 @@
 
 #include <Geode/Geode.hpp>
 #include <chrono>
+#include <vector>
 
 namespace ez {
 
@@ -12,6 +13,8 @@ class FpsModule : public Module {
 public:
 	char const* id() const override { return "fps"; }
 	char const* name() const override { return "FPS"; }
+
+	std::vector<Option> options() const override;
 
 	void onLoad() override;
 	void onFrame(float dt) override;

@@ -6,13 +6,41 @@
 		"mac": "2.2091",
 		"ios": "2.2091"
 	},
-	"version": "v0.1.0",
+	"version": "v0.2.1",
 	"id": "james.essentialz",
 	"name": "Essentialz",
-	"developer": "Maxix",
+	"developer": "James",
 	"description": "An all-in-one mod menu with high refresh rate support for mobile.",
-	"tags": ["universal", "utility", "customization", "cheat"],
+	"tags": [
+		"universal",
+		"utility",
+		"customization",
+		"cheat"
+	],
+	"resources": {
+		"sprites": [
+			"resources/*.png"
+		]
+	},
 	"settings": {
+		"show-bubble": {
+			"type": "bool",
+			"name": "Show menu bubble",
+			"description": "Mobile only. The floating Essentialz button: tap it to open the menu, drag it to move it.",
+			"default": true
+		},
+		"menu-key": {
+			"type": "string",
+			"name": "Menu key (PC)",
+			"description": "Press this key to open or close the menu on PC. Off disables the shortcut.",
+			"default": "Shift",
+			"one-of": [
+				"Shift",
+				"Ctrl",
+				"Alt",
+				"Off"
+			]
+		},
 		"show-fps": {
 			"type": "bool",
 			"name": "Show FPS counter",
